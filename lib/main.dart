@@ -126,7 +126,12 @@ class _MyHomePageState extends State<MyHomePage> {
               '$_name',
               style: Theme.of(context).textTheme.headlineMedium,
             ),
-            const Text('You have pushed the button this many times:'),
+            const Text(
+              'You have 👌 this many times:',
+              style: TextStyle(
+                fontFamilyFallback: ['.AppleColorEmojiUI'],
+                ),
+            ),
             Text(
               '$_counter',
               style: Theme.of(context).textTheme.headlineMedium,
