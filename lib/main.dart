@@ -127,10 +127,10 @@ class _MyHomePageState extends State<MyHomePage> {
               style: Theme.of(context).textTheme.headlineMedium,
             ),
             const Text(
-              'You have 👌 this many times:',
+              'You have 🔥 this many times:',
               style: TextStyle(
-                fontFamilyFallback: ['.AppleColorEmojiUI'],
-                ),
+                fontFamily: 'AppleEmoji',
+              ),
             ),
             Text(
               '$_counter',
